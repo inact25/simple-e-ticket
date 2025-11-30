@@ -1,0 +1,70 @@
+# Git
+.git
+.github
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Node modules
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Testing
+tests
+phpunit.xml
+.phpunit.result.cache
+
+# Environment
+.env
+.env.example
+.env.backup
+.env.testing
+
+# Documentation
+*.md
+!README.md
+AGENTS.md
+NEW_FEATURES.md
+PHONE_SUBJECT_UPDATE.md
+QUICKSTART_NEW_FEATURES.md
+
+# Development files
+.editorconfig
+.php_cs
+.php_cs.cache
+.styleci.yml
+
+# Storage (will be mounted as volume)
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+storage/app/public/*
+!storage/app/.gitignore
+!storage/app/public/.gitignore
+!storage/framework/.gitignore
+!storage/framework/cache/.gitignore
+!storage/framework/sessions/.gitignore
+!storage/framework/views/.gitignore
+!storage/logs/.gitignore
+
+# Bootstrap cache (will be mounted as volume)
+bootstrap/cache/*
+!bootstrap/cache/.gitignore
+
+# Vendor (will be installed in container)
+vendor
+
+# Public storage
+public/storage
+
+# Temporary files
+*.log
+*.cache
